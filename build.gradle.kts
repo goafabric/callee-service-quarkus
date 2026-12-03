@@ -58,7 +58,7 @@ dependencies {
 	testImplementation("io.quarkus:quarkus-rest-client-jackson")
 	testImplementation("io.quarkus:quarkus-jacoco")
 	testImplementation("com.tngtech.archunit:archunit-junit5")
-
+	testImplementation("io.quarkiverse.cucumber:quarkus-cucumber:1.5.0")
 }
 
 tasks.withType<Test> {
