@@ -1,3 +1,6 @@
+# 4.0.0
+- Upgrade to Quarkus 4.0
+
 # 3.24.4
 - Upgrade of Quarkus
 
