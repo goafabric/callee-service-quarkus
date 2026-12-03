@@ -13,7 +13,7 @@ plugins {
 	id("net.researchgate.release") version "3.2.0"
 	id("org.sonarqube") version "7.6.0.18749"
 
-	kotlin("jvm") version "2.4.21"
+	kotlin("jvm") version "2.5.0"
 }
 
 repositories {
