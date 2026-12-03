@@ -24,7 +24,7 @@ dependencies {
 	constraints {
 		testImplementation("org.assertj:assertj-core:3.27.7")
 		testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
-		implementation("io.quarkiverse.mcp:quarkus-mcp-server-http:2.1.0")
+		implementation("io.quarkiverse.mcp:quarkus-mcp-server-http:3.0.0.Alpha1")
 	}
 
 	implementation(enforcedPlatform("io.quarkus:quarkus-bom:4.0.1"))
@@ -46,7 +46,7 @@ dependencies {
 	implementation("io.quarkus:quarkus-container-image-jib")
 	
 	//mcp
-	implementation("io.quarkiverse.mcp:quarkus-mcp-server-http:3.0.0.Alpha1")
+	implementation("io.quarkiverse.mcp:quarkus-mcp-server-http")
 
 	//kotlin
 	implementation("io.quarkus:quarkus-kotlin")
