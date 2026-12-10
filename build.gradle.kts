@@ -9,7 +9,7 @@ tasks.withType<KotlinCompile>().all { compilerOptions { jvmTarget.set(JvmTarget.
 val dockerRegistry = "goafabric"
 plugins {
 	jacoco
-	id("io.quarkus") version "4.0.1"
+	id("io.quarkus") version "4.0.2"
 	id("net.researchgate.release") version "3.2.0"
 	id("org.sonarqube") version "7.6.0.18749"
 
@@ -27,7 +27,7 @@ dependencies {
 		implementation("io.quarkiverse.mcp:quarkus-mcp-server-http:3.0.0.Alpha1")
 	}
 
-	implementation(enforcedPlatform("io.quarkus:quarkus-bom:4.0.1"))
+	implementation(enforcedPlatform("io.quarkus:quarkus-bom:4.0.2"))
 }
 
 dependencies {
