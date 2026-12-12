@@ -20,6 +20,14 @@ repositories {
 	mavenCentral()
 }
 
+// Quarkus generates the gRPC/protobuf sources into build/classes/java/quarkus-generated-sources,
+// but does not register that directory with the Gradle source set anymore (quarkusio/quarkus#50486).
+// Without this, IDEs do not index the generated classes and show them as unresolved.
+sourceSets {
+	main { java.srcDir(layout.buildDirectory.dir("classes/java/quarkus-generated-sources/grpc")) }
+	test { java.srcDir(layout.buildDirectory.dir("classes/java/quarkus-test-generated-sources/grpc")) }
+}
+
 dependencies {
 	constraints {
 		testImplementation("org.assertj:assertj-core:3.27.7")
@@ -59,6 +67,8 @@ dependencies {
 	testImplementation("io.quarkus:quarkus-jacoco")
 	testImplementation("com.tngtech.archunit:archunit-junit5")
 
+	implementation("io.quarkus:quarkus-grpc")
+	implementation("com.google.protobuf:protobuf-kotlin")
 }
 
 tasks.withType<Test> {
@@ -109,4 +119,5 @@ sonarqube {
 tasks.matching { it.name == "checkSnapshotDependencies" }.configureEach {
 	enabled = false
 }
+
 

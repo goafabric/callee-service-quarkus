@@ -32,6 +32,7 @@ class ApplicationRulesTest {
             "javax..",
             "jakarta..",
             "io.quarkus..", "org.jboss..",
+            "io.smallrye..",
             "org.slf4j..",
             "com.fasterxml.jackson..","tools.jackson..",
             "org.flywaydb..",
