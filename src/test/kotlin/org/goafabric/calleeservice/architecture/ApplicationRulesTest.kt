@@ -62,7 +62,8 @@ class ApplicationRulesTest {
             "org.eclipse.microprofile..",
             "io.mcarle.konvert..",
             "io.quarkiverse.mcp..",
-            "io.vertx.core.http.."
+            "io.vertx.core.http..",
+            "io.grpc.."
         )
         .because("Only core and allowed libraries should be used to avoid unnecessary third-party dependencies")
 
