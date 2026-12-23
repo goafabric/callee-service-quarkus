@@ -10,7 +10,7 @@ val dockerRegistry = "goafabric"
 plugins {
 	jacoco
 	id("io.quarkus") version "4.0.2.1"
-	id("net.researchgate.release") version "3.2.0"
+	id("net.researchgate.release") version "4.0.0"
 	id("org.sonarqube") version "7.6.0.18749"
 
 	kotlin("jvm") version "2.5.0"
